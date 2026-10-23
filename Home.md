@@ -12,7 +12,7 @@ Once done voting/commenting be sure to "Save" the page at the bottom right of th
 
   <br/>[[/media/images/10.jpg]]
 
-10.jpg
+ name = 10.jpg
  
 - [ X] keep this 
 - [ X ] dispose        **Leroyle**
@@ -34,6 +34,8 @@ Once done voting/commenting be sure to "Save" the page at the bottom right of th
  💡 Next Image
  
  <br/>[[/media/images/10.jpg]]
+
+name = 10.jpg
  
 - [ ] keep this 
 - [ ] dispose 
@@ -55,6 +57,8 @@ Once done voting/commenting be sure to "Save" the page at the bottom right of th
 💡 Next Image
  <br/>[[/media/images/11.jpg]]
  
+name = 11.jpg
+
 - [ ] keep this 
 - [ ] dispose 
 - [ ] don't know 
@@ -74,6 +78,8 @@ Once done voting/commenting be sure to "Save" the page at the bottom right of th
  <br/>
 💡 Next Image
  <br/>[[/media/images/12.jpg]]
+
+name = 12.jpg
  
 - [x] keep this (Jordan, just the air stuff)
 - [ ] dispose 
