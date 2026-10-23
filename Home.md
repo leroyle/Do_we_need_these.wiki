@@ -12,7 +12,7 @@ Once done voting/commenting be sure to "Save" the page at the bottom right of th
 
   <br/>[[/media/images/10.jpg]]
  
-- [ ] keep this 
+- [ X] keep this 
 - [ X ] dispose        **Leroyle**
 - [ ] don't know 
  
