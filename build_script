@@ -1,0 +1,49 @@
+
+# A unix shell script to build a top level wiki file
+
+count=1
+#for i in `ls *.jpg`
+#do
+##echo $count
+#mv $i $count.jpg
+#count=`expr $count + 1`
+#done
+
+
+echo "Welcome to the Do_we_need_these wiki!" > dothem
+echo " " >> dothem
+echo "Look over the images, vote to keep or dispose or add comments" >> dothem
+echo " " >> dothem
+
+echo "You will need to Edit this page in order to vote either via the edit button in the top right of this page or via the link in the \"Want to comment ...\" note under each image. " >> dothem
+
+echo " " >> dothem
+echo "Once done voting/commenting be sure to \"Save\" the page at the bottom right of the page." >> dothem
+
+echo " " >> dothem
+echo " " >> dothem
+echo " " >> dothem
+
+for i in `ls *.jpg`
+do
+echo " <br/>[[/media/images/$i]]" >> dothem
+echo " " >> dothem
+echo "- [ ] keep this " >> dothem
+echo "- [ ] dispose " >> dothem
+echo "- [ ] don't know " >> dothem
+echo " " >> dothem
+echo " " >> dothem
+echo " " >> dothem
+echo " " >> dothem
+echo "💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) " >> dothem
+echo " " >> dothem
+echo "## Add your comments below " >> dothem
+echo " " >> dothem
+echo " " >> dothem
+echo " " >> dothem
+echo " " >> dothem
+echo " " >> dothem
+echo " " >> dothem
+echo " <br/>" >> dothem
+echo "💡 Next Image" >> dothem
+done 

@@ -1,1 +1,1070 @@
 Welcome to the Do_we_need_these wiki!
+ 
+Look over the images, vote to keep or dispose or add comments
+ 
+You will need to Edit this page in order to vote either via the edit button in the top right of this page or via the link in the "Want to comment ..." note under each image. 
+ 
+Once done voting/commenting be sure to "Save" the page at the bottom right of the page.
+ 
+ 
+ 
+ <br/>[[/media/images/10.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/11.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/12.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/13.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/14.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/15.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/16.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/17.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/18.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/19.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/1.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/20.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/21.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/22.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/23.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/24.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/25.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/26.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/27.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/28.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/29.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/2.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/30.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/31.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/32.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/33.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/34.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/35.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/36.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/37.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/38.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/39.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/3.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/40.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/41.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/42.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/43.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/44.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/45.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/46.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/47.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/48.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/49.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/4.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/50.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/51.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/52.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/53.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/5.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/6.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/7.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/8.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
+ <br/>[[/media/images/9.jpg]]
+ 
+- [ ] keep this 
+- [ ] dispose 
+- [ ] don't know 
+ 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ 
+ 
+ 
+ 
+ 
+ <br/>
+💡 Next Image
