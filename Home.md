@@ -8,6 +8,29 @@ Once done voting/commenting be sure to "Save" the page at the bottom right of th
  
  
  
+**An example where I vote to dispose, add a comment**
+
+  <br/>[[/media/images/10.jpg]]
+ 
+- [ ] keep this 
+- [ X ] dispose        **Leroyle**
+- [ ] don't know 
+ 
+ 
+ 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ 
+## Add your comments below 
+ 
+ Leroyle: I have no clue what it is
+
+ 
+ 
+ 
+ 
+ <br/>
+ 💡 Next Image
+ 
  <br/>[[/media/images/10.jpg]]
  
 - [ ] keep this 
