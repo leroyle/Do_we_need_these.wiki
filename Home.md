@@ -79,8 +79,8 @@ Once done voting/commenting be sure to "Save" the page at the bottom right of th
  
  
  
- 
-💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
+ LAL
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit#add-your-comments-below-2) 
  
 ## Add your comments below 
  
