@@ -88,10 +88,8 @@ Once done voting/commenting be sure to "Save" the page at the bottom right of th
  
  
  
- LAL
  <br/>
 💡 Next Image
-<a name="my-custom-anchor-point"></a>
  <br/>[[/media/images/13.jpg]]
  
 - [ ] keep this 
@@ -101,7 +99,7 @@ Once done voting/commenting be sure to "Save" the page at the bottom right of th
  
  
  
-💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit#my-custom-anchor-point) 
+💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
  
 ## Add your comments below 
  
