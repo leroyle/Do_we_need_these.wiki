@@ -11,6 +11,7 @@ Once done voting/commenting be sure to "Save" the page at the bottom right of th
 **An example where I vote to dispose, add a comment**
 
   <br/>[[/media/images/10.jpg]]
+10.jpg
  
 - [ X] keep this 
 - [ X ] dispose        **Leroyle**
