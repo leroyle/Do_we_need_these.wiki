@@ -73,7 +73,7 @@ Once done voting/commenting be sure to "Save" the page at the bottom right of th
 💡 Next Image
  <br/>[[/media/images/12.jpg]]
  
-- [ ] keep this 
+- [x] keep this (Jordan, just the air stuff)
 - [ ] dispose 
 - [ ] don't know 
  
@@ -434,7 +434,7 @@ Once done voting/commenting be sure to "Save" the page at the bottom right of th
  <br/>[[/media/images/29.jpg]]
  
 - [ ] keep this 
-- [ ] dispose 
+- [x] dispose (Jordan, but probably sell it)
 - [ ] don't know 
  
  
@@ -973,7 +973,7 @@ Once done voting/commenting be sure to "Save" the page at the bottom right of th
 💡 Next Image
  <br/>[[/media/images/53.jpg]]
  
-- [ ] keep this 
+- [x] keep this (Jordan, although Lucas should label it)
 - [ ] dispose 
 - [ ] don't know 
  
@@ -1013,7 +1013,7 @@ Once done voting/commenting be sure to "Save" the page at the bottom right of th
 💡 Next Image
  <br/>[[/media/images/6.jpg]]
  
-- [ ] keep this 
+- [x] keep this (Jordan)
 - [ ] dispose 
 - [ ] don't know 
  
@@ -1073,7 +1073,7 @@ Once done voting/commenting be sure to "Save" the page at the bottom right of th
 💡 Next Image
  <br/>[[/media/images/9.jpg]]
  
-- [ ] keep this 
+- [x] keep this (Jordan)
 - [ ] dispose 
 - [ ] don't know 
  
