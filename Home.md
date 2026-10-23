@@ -12,7 +12,7 @@ Once done voting/commenting be sure to "Save" the page at the bottom right of th
 
   <br/>[[/media/images/10.jpg]]
 
- name = 10.jpg
+ name = 10.jpg  example edit
  
 - [ X] keep this 
 - [ X ] dispose        **Leroyle**
@@ -78,6 +78,9 @@ name = 11.jpg
  <br/>
 💡 Next Image
  <br/>[[/media/images/12.jpg]]
+ 
+name = 12.jpg
+
 
 name = 12.jpg
  
@@ -99,7 +102,10 @@ name = 12.jpg
  <br/>
 💡 Next Image
  <br/>[[/media/images/13.jpg]]
- 
+  
+name = 13.jpg
+
+
 - [ ] keep this 
 - [ ] dispose 
 - [ ] don't know 
@@ -119,7 +125,10 @@ name = 12.jpg
  <br/>
 💡 Next Image
  <br/>[[/media/images/14.jpg]]
- 
+  
+name = 14.jpg
+
+
 - [ ] keep this 
 - [ ] dispose 
 - [ ] don't know 
@@ -139,7 +148,10 @@ name = 12.jpg
  <br/>
 💡 Next Image
  <br/>[[/media/images/15.jpg]]
- 
+  
+name = 15.jpg
+
+
 - [ ] keep this 
 - [ ] dispose 
 - [ ] don't know 
@@ -159,7 +171,10 @@ name = 12.jpg
  <br/>
 💡 Next Image
  <br/>[[/media/images/16.jpg]]
- 
+  
+name = 16.jpg
+
+
 - [ ] keep this 
 - [ ] dispose 
 - [ ] don't know 
@@ -179,7 +194,10 @@ name = 12.jpg
  <br/>
 💡 Next Image
  <br/>[[/media/images/17.jpg]]
- 
+  
+name = 17.jpg
+
+
 - [ ] keep this 
 - [ ] dispose 
 - [ ] don't know 
@@ -199,7 +217,10 @@ name = 12.jpg
  <br/>
 💡 Next Image
  <br/>[[/media/images/18.jpg]]
- 
+  
+name = 18.jpg
+
+
 - [ ] keep this 
 - [ ] dispose 
 - [ ] don't know 
@@ -219,7 +240,10 @@ name = 12.jpg
  <br/>
 💡 Next Image
  <br/>[[/media/images/19.jpg]]
- 
+  
+name = 19.jpg
+
+
 - [ ] keep this 
 - [ ] dispose 
 - [ ] don't know 
@@ -239,7 +263,10 @@ name = 12.jpg
  <br/>
 💡 Next Image
  <br/>[[/media/images/1.jpg]]
- 
+  
+name = 1.jpg
+
+
 - [ ] keep this 
 - [ ] dispose 
 - [ ] don't know 
@@ -259,7 +286,10 @@ name = 12.jpg
  <br/>
 💡 Next Image
  <br/>[[/media/images/20.jpg]]
- 
+  
+name = 20.jpg
+
+
 - [ ] keep this 
 - [ ] dispose 
 - [ ] don't know 
@@ -279,7 +309,10 @@ name = 12.jpg
  <br/>
 💡 Next Image
  <br/>[[/media/images/21.jpg]]
- 
+  
+name = 21.jpg
+
+
 - [ ] keep this 
 - [ ] dispose 
 - [ ] don't know 
@@ -299,6 +332,9 @@ name = 12.jpg
  <br/>
 💡 Next Image
  <br/>[[/media/images/22.jpg]]
+
+name = 22.jpg
+
  
 - [ ] keep this 
 - [ ] dispose 
@@ -319,7 +355,10 @@ name = 12.jpg
  <br/>
 💡 Next Image
  <br/>[[/media/images/23.jpg]]
- 
+
+ name = 23.jpg
+
+
 - [ ] keep this 
 - [ ] dispose 
 - [ ] don't know 
@@ -340,6 +379,9 @@ name = 12.jpg
 💡 Next Image
  <br/>[[/media/images/24.jpg]]
  
+name = 24.jpg
+
+
 - [ ] keep this 
 - [ ] dispose 
 - [ ] don't know 
@@ -359,7 +401,10 @@ name = 12.jpg
  <br/>
 💡 Next Image
  <br/>[[/media/images/25.jpg]]
- 
+
+ name = 25.jpg
+
+
 - [ ] keep this 
 - [ ] dispose 
 - [ ] don't know 
@@ -380,6 +425,9 @@ name = 12.jpg
 💡 Next Image
  <br/>[[/media/images/26.jpg]]
  
+name = 26.jpg
+
+
 - [ ] keep this 
 - [ ] dispose 
 - [ ] don't know 
@@ -400,6 +448,9 @@ name = 12.jpg
 💡 Next Image
  <br/>[[/media/images/27.jpg]]
  
+name = 27.jpg
+
+
 - [ ] keep this 
 - [ ] dispose 
 - [ ] don't know 
@@ -420,6 +471,9 @@ name = 12.jpg
 💡 Next Image
  <br/>[[/media/images/28.jpg]]
  
+name = 28.jpg
+
+
 - [ ] keep this 
 - [ ] dispose 
 - [ ] don't know 
@@ -440,6 +494,9 @@ name = 12.jpg
 💡 Next Image
  <br/>[[/media/images/29.jpg]]
  
+name = 29.jpg
+
+
 - [ ] keep this 
 - [x] dispose (Jordan, but probably sell it)
 - [ ] don't know 
@@ -460,6 +517,9 @@ name = 12.jpg
 💡 Next Image
  <br/>[[/media/images/2.jpg]]
  
+name = 2.jpg
+
+
 - [ ] keep this 
 - [ ] dispose 
 - [ ] don't know 
