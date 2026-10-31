@@ -1086,28 +1086,7 @@ name = 51.jpg
  
  
  
- 
- <br/>
-💡 Next Image
- <br/>[[/media/images/52.jpg]]
-   
-name = 52.jpg
 
-
-- [ ] keep this 
-- [ ] dispose 
-- [ ] don't know 
- 
- 
- 
- 
-💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
- 
-## Add your comments below 
- 
- 
- 
- 
  
  
  <br/>
