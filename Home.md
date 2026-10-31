@@ -1111,26 +1111,7 @@ name = 52.jpg
  
  
  <br/>
-💡 Next Image
- <br/>[[/media/images/53.jpg]]
-   
-name = 53.jpg
 
-
-- [x] keep this (Jordan, although Lucas should label it)
-- [ ] dispose 
-- [ ] don't know 
- 
- 
- 
- 
-💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
- 
-## Add your comments below 
- 
- 
- 
- 
  
  
  <br/>
