@@ -382,7 +382,7 @@ name = 22.jpg
 name = 24.jpg
 
 
-- [ ] keep this 
+- [ ] keep this   It's moved to the metal working area
 - [ ] dispose 
 - [ ] don't know 
  
