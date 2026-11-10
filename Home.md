@@ -472,27 +472,7 @@ name = 29.jpg
  
  
  
- <br/>
-💡 Next Image
- <br/>[[/media/images/2.jpg]]
- 
-name = 2.jpg
 
-
-- [ ] keep this 
-- [ ] dispose 
-- [ ] don't know 
- 
- 
- 
- 
-💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
- 
-## Add your comments below 
- 
- 
- 
- 
  
  
  <br/>
