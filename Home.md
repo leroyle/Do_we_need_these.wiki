@@ -376,26 +376,6 @@ name = 22.jpg
  
  
  <br/>
-💡 Next Image
- <br/>[[/media/images/24.jpg]]
- 
-name = 24.jpg
-
-
-- [ ] keep this   It's moved to the metal working area
-- [ ] dispose 
-- [ ] don't know 
- 
- 
- 
- 
-💡 Want to comment on this item? [Edit this wiki page](https://github.com/leroyle/Do_we_need_these/wiki/Home/_edit) 
- 
-## Add your comments below 
- 
- 
- 
- 
  
  
  <br/>
@@ -450,7 +430,7 @@ name = 26.jpg
  
 name = 27.jpg
 
-
+blue
 - [ ] keep this 
 - [ ] dispose 
 - [ ] don't know 
